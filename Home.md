@@ -2,7 +2,7 @@
 
 Aqui você vai encontrar todos os documentos existentes de nosso projeto, para otimizar sua busca.
 
-#### Sprint Report: https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaLBEiWcg/edit?utm_content=DAGhpgiz130&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+Sprint Report: https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaLBEiWcg/edit?utm_content=DAGhpgiz130&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 🔎 Visão Geral do Projeto
 
