@@ -7,10 +7,9 @@ Sprint Report: https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaLBEiWcg/e
 # 🔎 Visão Geral do Projeto
 
 # 👥 Equipe do Projeto
-## 1. Nome
-(por algum motivo não quis pegar a lista)
-* Função:
-* Github:
+## 1. José Neto
+* Função: Dev Front-End
+* Github: https://github.com/JoseNNeto
 
 # 📚 Documentação/Marcos
 
