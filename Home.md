@@ -9,11 +9,41 @@ Sprint Report: https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaLBEiWcg/e
 # 👥 Equipe do Projeto
 ## 1. Nome
 (por algum motivo não quis pegar a lista)
-### * Função:
-### * Github:
+* Função:
+* Github:
 
-# 📚 Documentos do Projeto
+# 📚 Documentação/Marcos
 
+##Contexto de Engenharia de Software
+  *Termo de Abertura do Projeto (TAP):
+  *Análise de Concorrência:
+  *Documento de Visão:
+  *Documento de Requisitos (User Stories):
+  *Documento de Arquitetura de Desenvolvimento:
+  *Documento de Modelagem de Dados:
+  *Plano de Testes:
+  *Processo de Criação dos Testes Unitários:
+  *Manual de uso do sistema:
 
+##Contexto de Segurança
+  *Modelagem de Ameaças:
+  *Guia de Boas Práticas de Desenvolvimento Seguro:
+  *Zero vulnerability alerts no github:
+  *Critérios de Qualidade de Código no SonarQube (Mínimo de 70% de testes, 0 bugs críticos e 0 vulnerabilidades críticas):
+  *Modelagem de ameaças:
+  *Certificados SSL atrelado ao domínio com proxy reverso:
+  *Cumprir a academia PortSwigger
+
+##Contexto de Infra
+  *Aplicação conteinerizada:
+  *Guia de Execução e Configuração com docker e docker compose:
+  *Início de esteira de CI e CD (lint, testes, análise da imagem (docker scout - 0 vulnerabilidades críticas):
+  *Image build e container registry - no seu repo do [github](https://docs.github.com/pt/packages/working-with-a-github-packages-registry/working-with-the-container-registry)):
+  *Guia DevSecOps (CI/CD e Deploy):
+  *VM rodando como IaaS em uma nuvem:
+  *Aplicação conteinerizada rodando nessa VM:
+  *Nome de domínio para a aplicação
+  *Esteira completa de CI e CD (+ SAST, DAST, portainer):
+  *Monitoramento da aplicação e da VM:
 
 
