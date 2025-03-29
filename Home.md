@@ -12,6 +12,10 @@ Prontuário Eletrônico para policlínicas e farmácias.
 * Função: Dev Front-End
 * Github: https://github.com/JoseNNeto
 
+## 2. Fátima Cristina
+* Função: UI/UX
+* Github: https://github.com/crissilvacs
+
 # 📚 Documentação/Marcos
 
 ## Contexto de Engenharia de Software
