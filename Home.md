@@ -13,19 +13,19 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 # 👥 Equipe do Projeto
 ## 1. Fátima Cristina
 * Função: UI/UX
-* Github: https://github.com/crissilvacs
+* Github: [crissilvacs](https://github.com/crissilvacs)
 
 ## 2. José Neto
 * Função: Dev Front-End
-* Github: https://github.com/JoseNNeto
+* Github: [JoseNNeto](https://github.com/JoseNNeto)
 
 ## 3. José Mirosmar
 * Função: Dev Back-End
-* Github: coloca o link aqui caba safado
+* Github: [sudown](https://github.com/sudown)
 
 ## 4. Tomas Braz
 * Função: DevSecOps
-* Github: coloca o link aqui caba safado
+* Github: [Tomas025](https://github.com/Tomas025)
 
 # 📚 Documentação/Marcos
 
