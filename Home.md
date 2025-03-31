@@ -11,13 +11,21 @@ O Prontuário Eletrônico para Policlínicas e Farmácias é uma solução digit
 Seu principal objetivo é melhorar a experiência de pacientes e profissionais de saúde, aumentando a agilidade, garantindo conformidade com os processos e promovendo um ambiente de atendimento mais eficiente e seguro.
 
 # 👥 Equipe do Projeto
-## 1. José Neto
+## 1. Fátima Cristina
+* Função: UI/UX
+* Github: https://github.com/crissilvacs
+
+## 2. José Neto
 * Função: Dev Front-End
 * Github: https://github.com/JoseNNeto
 
-## 2. Fátima Cristina
-* Função: UI/UX
-* Github: https://github.com/crissilvacs
+## 3. José Mirosmar
+* Função: Dev Back-End
+* Github: coloca o link aqui caba safado
+
+## 4. Tomas Braz
+* Função: DevSecOps
+* Github: coloca o link aqui caba safado
 
 # 📚 Documentação/Marcos
 
