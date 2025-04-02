@@ -30,7 +30,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 # 📚 Documentação/Marcos
 
 ## Contexto de Engenharia de Software
-  * Termo de Abertura do Projeto (TAP): (./Termo-de-Abertura-do-Projeto-(TAP))
+  * [Termo de Abertura do Projeto (TAP)] (./Termo-de-Abertura-do-Projeto-(TAP))
   * Análise de Concorrência:
   * Documento de Visão:
   * Documento de Requisitos (User Stories):
