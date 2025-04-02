@@ -61,7 +61,7 @@ O projeto propõe a entrega de um sistema web responsivo para gestão clínica e
 
 ## 6. Restrições
 
-- **Limite de Tempo:** O projeto deverá ser concluído e entregue em um prazo máximo de 4 meses, conforme o cronograma estabelecido.
+- **Limite de Tempo:** O projeto deverá ser concluído e entregue até o final do semestre letívo, conforme o cronograma estabelecido.
 
 - **Escopo Delimitado:** Qualquer ampliação de funcionalidades ou mudanças no escopo inicialmente definido só poderão ser realizadas mediante reavaliação do cronograma e dos recursos disponíveis.
 
