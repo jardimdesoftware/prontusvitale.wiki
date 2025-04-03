@@ -2,7 +2,7 @@
 
 # 2. Clean Architecture
 
-# 3. Componentes Principais
+# 3. Next Architecture
 
 # 4. Diagrama de Container
 
