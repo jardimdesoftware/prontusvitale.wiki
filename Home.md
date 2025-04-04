@@ -32,7 +32,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 ### Contexto de Engenharia de Software
 - [Termo de Abertura do Projeto (TAP)](./Termo-de-Abertura-do-Projeto-(TAP))
   * Análise de Concorrência:
-  * Documento de Visão:
+- [Documento de Visão](./Documento de Visão)
   * Documento de Requisitos (User Stories):
 - [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento)
   * Documento de Modelagem de Dados:
