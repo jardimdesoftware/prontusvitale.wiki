@@ -34,7 +34,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
   * Análise de Concorrência:
   * Documento de Visão:
   * Documento de Requisitos (User Stories):
-- [Documento de Arquitetura de Desenvolvimento] (./Documento-de-Arquitetura-de-Desenvolvimento)
+- [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento)
   * Documento de Modelagem de Dados:
   * Plano de Testes:
   * Processo de Criação dos Testes Unitários:
