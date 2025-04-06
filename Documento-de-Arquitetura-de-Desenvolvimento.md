@@ -1,7 +1,20 @@
 # 1. Introdução
 
 # 2. Clean Architecture
+A API do Polifarm é estruturada com base no padrão de Clean Architecture, com o objetivo de garantir uma separação clara de responsabilidades, maior facilidade de testes e escalabilidade. Essa abordagem promove um design desacoplado, onde as regras de negócio não dependem de detalhes de infraestrutura, como frameworks, bancos de dados ou bibliotecas externas.
 
+🔁 Camadas Principais
+🧠 Domain/ – Regras de Negócio
+Contém as entidades do domínio, interfaces de repositórios e tipos genéricos como ResultPattern<T> e Notification. Essa camada é o núcleo do sistema e não depende de nenhuma tecnologia externa.
+
+🎯 Application/ – Casos de Uso
+Responsável pela lógica de aplicação. Contém os casos de uso que coordenam o fluxo da lógica de negócio. Essa camada consome interfaces da camada Domain, sem depender de detalhes de implementação.
+
+🏗️ Infrastructure/ – Implementações Técnicas
+Agrupa a implementação concreta das dependências externas, como repositórios com Entity Framework, serviços de autenticação, envio de e-mails, etc. Depende de bibliotecas e frameworks.
+
+🌐 API/ – Interface HTTP
+Expõe os endpoints da aplicação por meio de Controllers. Realiza a orquestração entre entrada de dados (requisições), validações e casos de uso. Também é responsável por lidar com erros e formatar as respostas.
 # 3. Next Folders
 
 O projeto utiliza o framework Next.js, estruturado com base no App Router. A seguir, são descritas as principais pastas do projeto front-end, com suas respectivas responsabilidades:
