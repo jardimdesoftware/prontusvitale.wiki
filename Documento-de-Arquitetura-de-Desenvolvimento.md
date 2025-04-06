@@ -1,20 +1,22 @@
 # 1. Introdução
 
-# 2. Clean Architecture
-A API do Polifarm é estruturada com base no padrão de Clean Architecture, com o objetivo de garantir uma separação clara de responsabilidades, maior facilidade de testes e escalabilidade. Essa abordagem promove um design desacoplado, onde as regras de negócio não dependem de detalhes de infraestrutura, como frameworks, bancos de dados ou bibliotecas externas.
+# 2. API
+A API segue os princípios da Clean Architecture, proposta por Robert C. Martin (Uncle Bob). A estrutura foi desenhada para garantir baixo acoplamento, alta coesão e facilitar a manutenção e evolução do sistema.
 
-🔁 Camadas Principais
-🧠 Domain/ – Regras de Negócio
-Contém as entidades do domínio, interfaces de repositórios e tipos genéricos como ResultPattern<T> e Notification. Essa camada é o núcleo do sistema e não depende de nenhuma tecnologia externa.
+A arquitetura é dividida em camadas concêntricas, com dependências direcionadas de fora para dentro. Cada camada possui uma responsabilidade bem definida, conforme ilustrado abaixo:
 
-🎯 Application/ – Casos de Uso
-Responsável pela lógica de aplicação. Contém os casos de uso que coordenam o fluxo da lógica de negócio. Essa camada consome interfaces da camada Domain, sem depender de detalhes de implementação.
 
-🏗️ Infrastructure/ – Implementações Técnicas
-Agrupa a implementação concreta das dependências externas, como repositórios com Entity Framework, serviços de autenticação, envio de e-mails, etc. Depende de bibliotecas e frameworks.
+🧠 Domain – Regras de Negócio
+Contém as entidades e a lógica central do negócio. Essa camada é isolada de detalhes externos, como frameworks, bancos de dados ou protocolos de comunicação. Nenhuma dependência externa é permitida nesta camada.
 
-🌐 API/ – Interface HTTP
-Expõe os endpoints da aplicação por meio de Controllers. Realiza a orquestração entre entrada de dados (requisições), validações e casos de uso. Também é responsável por lidar com erros e formatar as respostas.
+🎯 Application – Casos de Uso e Interfaces
+Responsável por orquestrar os casos de uso da aplicação. Define os serviços da aplicação, manipulando as entidades do domínio e coordenando o fluxo de dados entre as camadas. As interfaces (gateways) para acesso a recursos externos também são definidas aqui, permitindo que a lógica de aplicação dependa de abstrações.
+
+🔌 Infrastructure – Implementações Técnicas
+Contém as implementações concretas das interfaces da camada de aplicação. Aqui estão os repositórios de acesso a banco de dados, serviços externos, configurações e utilitários relacionados à infraestrutura.
+
+🌐 API – Interface com o mundo externo
+Responsável por expor os endpoints da aplicação. Lida com a comunicação HTTP, autenticação/autorização, serialização de dados e conversão entre DTOs e entidades da aplicação. Essa camada apenas consome os casos de uso definidos na camada de aplicação.
 
 🧭 Diagrama de Camadas
 ![image](https://github.com/user-attachments/assets/72bb6ee9-977d-4cd9-8256-e4368d4d9f01)
