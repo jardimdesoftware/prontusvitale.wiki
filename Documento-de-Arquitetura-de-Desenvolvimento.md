@@ -15,6 +15,10 @@ Agrupa a implementação concreta das dependências externas, como repositórios
 
 🌐 API/ – Interface HTTP
 Expõe os endpoints da aplicação por meio de Controllers. Realiza a orquestração entre entrada de dados (requisições), validações e casos de uso. Também é responsável por lidar com erros e formatar as respostas.
+
+🧭 Diagrama de Camadas
+![image](https://github.com/user-attachments/assets/72bb6ee9-977d-4cd9-8256-e4368d4d9f01)
+
 # 3. Next Folders
 
 O projeto utiliza o framework Next.js, estruturado com base no App Router. A seguir, são descritas as principais pastas do projeto front-end, com suas respectivas responsabilidades:
