@@ -34,7 +34,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
   * Análise de Concorrência:
 - [Documento de Visão](./Documento-de-Visão)
 - [Documento de Requisitos (histórias de usuários)](./Documento-de-Requisitos-(histórias-de-usuários))
-- [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento)
+- [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento) (Incompleto)
   * Documento de Modelagem de Dados:
   * Plano de Testes:
   * Processo de Criação dos Testes Unitários:
@@ -42,7 +42,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 
 ## Contexto de Segurança
   * Modelagem de Ameaças:
-  * [Guia de Boas Práticas de Desenvolvimento Seguro](./Guia-de-Boas-Práticas-de-Desenvolvimento-Seguro)
+  * [Guia de Boas Práticas de Desenvolvimento Seguro](./Guia-de-Boas-Práticas-de-Desenvolvimento-Seguro) (Incompleto)
   * Modelagem de ameaças:
 
 ## Contexto de Infra
