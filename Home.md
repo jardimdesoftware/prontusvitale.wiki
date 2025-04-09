@@ -49,7 +49,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
   * Guia de Execução e Configuração com docker e docker compose:
   * Guia DevSecOps (CI/CD e Deploy):
 
-# Marcos 🎯
+# 🎯 Marcos 
 ✅❌
 ## Contexto de Segurança
   * Zero vulnerability alerts no github:
