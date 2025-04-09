@@ -8,14 +8,66 @@ Serão adotados os quatro príncipios de segurança da informação:
 * **Integridade:** Garantir que as informações sejam precisas e completas, e que não tenham sido alteradas de maneira não autorizada.
 # 3. Fases do SDL Aplicadas ao Desenvolvimento
 ### 3.1 Treinamento
+Os membros da equipe devem fazer um treinamento sobre segurança, abordando práticas de desenvolvimento e padrões de proteção de dados. Todos devem:
+* Concluir os laboratórios Server-Side, Client-Side, e mais 4 laboratórios avançados disponíveis no PortSwigger Web Security Academy.
+* Estar atualizados com as vulnerabilidades da OWASP Top 10.
+* Participar de sessões internas sobre LGPD, proteção de dados médicos e ética na manipulação de informações sensíveis.
 ### 3.2 Requisitos
+* Definir requisitos de segurança desde o início do projeto.
+* Incluir os seguintes requisitos mínimos:
+   1. Criptografia de dados em repouso e em trânsito (ex: TLS 1.2+ e AES-256).
+   2. Controle de acesso baseado em papéis (RBAC) com separação clara de permissões.
+   3. Autenticação forte, com suporte a autenticação em duas etapas (2FA).
+   4. Registro de auditoria completo de todas as ações críticas.
+   5. Logs protegidos contra adulterações.
+* Considerar regulamentações legais como a LGPD e normas da ANS para prontuários eletrônicos.
 ### 3.3 Design
+* Aplicar o princípio do menor privilégio para usuários e processos.
+* Usar modelagem de ameaças (Threat Modeling) com ferramentas como o Microsoft Threat Modeling Tool para identificar riscos no sistema.
+* Planejar o sistema com uma arquitetura segura, que inclua:
+   1. Camadas bem definidas (apresentação, lógica de negócios, persistência).
+   2. Proteções contra injeções (SQL, NoSQL, comando de sistema, etc).
+   3. Mecanismos de timeout e rate limiting para evitar ataques de força bruta.
+* Considerar padrões como OWASP ASVS para embasar as decisões de design.
 ### 3.4 Implementação
+* Validar e sanitizar todas as entradas de usuários, mesmo as internas.
+* Utilizar frameworks e bibliotecas seguras e mantidas pela comunidade.
+* Proibir o uso de funções inseguras (ex: eval, exec, SQL dinâmico sem parâmetros).
+* Garantir que as credenciais e chaves secretas não estejam no código-fonte.
+* Habilitar Content Security Policy (CSP), XSS Protection e outras headers HTTP.
+* Fazer uso de linters de segurança e análise estática de código (como SonarQube ou CodeQL).
 ### 3.5 Verificação
+* Realizar testes de segurança automatizados e manuais, incluindo:
+  1. Análise estática (SAST)
+  2. Análise dinâmica (DAST)
+  3. Testes de fuzzing e exploração de APIs
+* Executar testes de penetração periódicos, internos ou com empresas especializadas.
+* Validar o comportamento do sistema em casos de falhas (fail securely).
+* Garantir que todos os endpoints estejam protegidos com autenticação e autorização.
 ### 3.6 Liberação
+* Garantir que todos os testes de segurança tenham sido aprovados antes da publicação.
+* Fazer uma revisão de segurança final, com checklist de conformidade.
+* Verificar que:
+  1.Logs estão funcionando e protegidos.
+  2. Dados sensíveis estão criptografados.
+  3. Apenas usuários autorizados têm acesso às funcionalidades.
+* Incluir um plano de rollback caso algo dê errado no ambiente de produção.
 ### 3.7 Resposta
-# 4. Boas Práticas de Segurança Específicas
+* Definir e documentar um plano de resposta a incidentes, com:
+  1. Equipe responsável e contatos.
+  2. Procedimentos para identificação, contenção, erradicação e recuperação.
+  3. Comunicação com partes afetadas (usuários, ANS, etc).
+* Realizar simulações de incidentes de segurança periodicamente.
+* Manter canais de comunicação abertos para relato de vulnerabilidades, como e-mail de segurança e política de bug bounty (se possível).
+* Aprender com cada incidente: revisar logs, documentar lições e ajustar processos.
+# 4. Boas Práticas de Segurança
 # 5. Ferramentas e Processos
+* **SonarQube:** Análise estática do código para detectar vulnerabilidades.
+* **Ferramenta para verificação de dependências:** Monitoramento de pacotes inseguros na pipeline CI/CD.
+
 # 6. Monitoramento e Auditoria
+* Implementação de sistemas de monitoramento para detectar comportamentos anormais.
+* Auditorias periódicas de segurança no código e infraestrutura.
+
 # 7. Conclusão
 Este documento mostra procedimentos e práticas para serem seguidas durante o desenvolvimento do Prontuário Eletrônico para Policlínicas e Farmácias. Com isso, busca-se a segurança como um aspecto importante do sistema. Implementar essas práticas vai ajudar a proteger os dados do usuário, garantir que os padrões de segurança sejam seguidos e minimizar o risco de vulnerabilidades.
