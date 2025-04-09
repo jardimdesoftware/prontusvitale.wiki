@@ -61,6 +61,50 @@ Os membros da equipe devem fazer um treinamento sobre segurança, abordando prá
 * Manter canais de comunicação abertos para relato de vulnerabilidades, como e-mail de segurança e política de bug bounty (se possível).
 * Aprender com cada incidente: revisar logs, documentar lições e ajustar processos.
 # 4. Boas Práticas de Segurança
+### 4.1 Validação e Codificação de Dados
+* Todas as entradas de usuário devem ser validadas e sanitizadas.
+* Utilização de listas brancas (whitelisting) para definir valores permitidos.
+* Aplicar codificação de saída (output encoding) para prevenir ataques como XSS.
+* Validação deve ocorrer tanto no cliente quanto no servidor.
+### 4.2 Gerenciamento de Sessão
+* Sessões devem expirar após período de inatividade definido (ex: 15 min).
+* Utilizar cookies seguros (HttpOnly, Secure, SameSite=Strict).
+* Regenerar o ID de sessão após login para evitar fixation.
+* Proteger endpoints sensíveis com validação ativa de sessão.
+* Invalidar sessões ao fazer logout ou trocar a senha.
+### 4.3 Autenticação e Autorização
+* Utilizar autenticação multifator (MFA) para usuários com acesso privilegiado.
+* Armazenar senhas usando hashing com sal (ex: Argon2, bcrypt).
+* Nunca armazenar senhas em texto puro.
+* Implementar controle de acesso baseado em papéis (RBAC).
+* Verificar permissões em cada requisição, não só na interface.
+### 4.4 Criptografia e Proteção de Dados
+* Todos os dados sensíveis devem ser criptografados em repouso e em trânsito.
+* Usar TLS 1.2 ou superior para conexões seguras.
+* Gerenciar chaves criptográficas com ferramentas adequadas (ex: AWS KMS, HashiCorp Vault).
+* Evitar reinventar algoritmos criptográficos. Sempre use bibliotecas confiáveis.
+* Informações como CPF, prontuário e resultados médicos devem ser anonimizadas ou pseudonimizadas quando possível.
+### 4.5 Registro e Auditoria
+* Registre todas as ações sensíveis (login, logout, alteração de dados, etc).
+* Os logs devem ser protegidos contra alterações e acessos não autorizados.
+* Informações sensíveis nunca devem aparecer nos logs (ex: senhas, tokens).
+* Usar logs para detecção e resposta a incidentes de segurança.
+* Implementar um sistema de auditoria com rastreabilidade por usuário.
+### 4.6 Segurança na Comunicação
+* Toda comunicação entre sistemas e APIs deve ser criptografada (HTTPS).
+* Utilizar tokens de autenticação temporários e com escopo limitado.
+* Implementar verificação de origem e destino (CORS configurado corretamente).
+* Evitar o uso de protocolos antigos ou inseguros (ex: FTP, HTTP, TLS < 1.2).
+### 4.7 Segurança em Dependências
+* Manter todas as dependências e bibliotecas atualizadas.
+* Utilizar ferramentas de análise de vulnerabilidades (ex: npm audit, pip-audit, Snyk, Dependabot).
+* Evitar dependências não mantidas ou com histórico de falhas críticas.
+* Isolar ambientes de desenvolvimento e produção para minimizar riscos.
+### 4.8 Defesa Contra Ataques Comuns
+* Implementar proteções contra brute force (limite de tentativas + captcha).
+* Prevenir CSRF com tokens específicos por sessão.
+* Evitar injeções SQL/NoSQL/LDAP usando queries parametrizadas.
+* Aplicar rate limiting e bloqueio de IPs suspeitos.
 # 5. Ferramentas e Processos
 * **SonarQube:** Análise estática do código para detectar vulnerabilidades.
 * **Ferramenta para verificação de dependências:** Monitoramento de pacotes inseguros na pipeline CI/CD.
