@@ -1,1 +1,67 @@
-Hello friend
+# Modelagem de Ameaças
+
+## 1. Introdução
+
+Este documento descreve a modelagem de ameaças para o sistema, com foco na proteção de sua API e integração com o frontend. A abordagem utilizada é baseada no modelo STRIDE, que categoriza diferentes tipos de ameaças e propõe estratégias de mitigação. O objetivo é identificar pontos vulneráveis da aplicação e definir medidas preventivas que garantam a segurança e integridade dos dados e funcionalidades.
+
+---
+
+## 2. Identificação dos Componentes do Sistema
+
+O sistema é composto pelos seguintes componentes principais:
+
+- **Frontend**: Aplicação web acessada por usuários finais. Responsável pela interface e interação com o usuário.
+- **API**: Responsável por tratar requisições, aplicar regras de negócio, orquestrar serviços e gerenciar dados.
+- **Banco de Dados**: Armazena os dados persistentes da aplicação.
+
+A comunicação entre frontend e API é realizada via HTTPS, com autenticação baseada em tokens JWT.
+
+---
+
+## 3. Análise de Ameaças
+
+### 3.1 Modelo STRIDE
+
+O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida pela Microsoft. Ele categoriza ameaças de acordo com a tabela a seguir:
+
+| Ameaça                    | Descrição |
+|---------------------------|-----------|
+| **Spoofing**              | Quando um atacante finge ser outro usuário ou sistema, obtendo acesso indevido. |
+| **Tampering**             | Modificação maliciosa de dados, seja em trânsito ou armazenados. |
+| **Repudiation**           | Quando uma ação realizada não pode ser atribuída a um agente, dificultando rastreamento. |
+| **Information Disclosure**| Exposição de informações sensíveis para usuários não autorizados. |
+| **Denial of Service (DoS)** | Tornar um serviço indisponível, geralmente por sobrecarga. |
+| **Elevation of Privilege**| Acesso indevido a funcionalidades além do nível de permissão do usuário. |
+
+---
+
+### 3.2 Ameaças e Mitigações
+
+#### API
+
+| Ameaça                    | Possível Vetor                                                                  | Mitigação Proposta |
+|---------------------------|----------------------------------------------------------------------------------|---------------------|
+| **Spoofing**              | Requisições forjadas com credenciais roubadas.                                  | Autenticação via JWT; validação de identidade e escopos. |
+| **Tampering**             | Manipulação de payloads para alterar dados ou burlar lógica.                     | Validação de entrada; uso de DTOs; sanitização dos dados. |
+| **Repudiation**           | Usuário nega ter realizado ações sensíveis.                                      | Registro detalhado de logs (IP, token, timestamp). |
+| **Information Disclosure**| Dados sensíveis expostos em endpoints ou mensagens de erro.                      | Uso de HTTPS; controle de permissões; mascaramento de dados. |
+| **Denial of Service**     | Envio massivo de requisições para sobrecarregar a API.                           | Rate limiting; throttling; monitoração ativa. |
+| **Elevation of Privilege**| Usuário comum tenta acessar rotas administrativas ou dados restritos.            | Autorização baseada em roles; checagem explícita por endpoint. |
+
+#### Frontend
+
+| Ameaça                    | Possível Vetor                                                                  | Mitigação Proposta |
+|---------------------------|----------------------------------------------------------------------------------|---------------------|
+| **Spoofing**              | Usuário simula outro cliente através de manipulação local.                       | Uso de tokens seguros e não expor informações sensíveis no client-side. |
+| **Tampering**             | Modificação do código cliente ou do payload antes do envio.                      | Uso de ferramentas de build para ofuscação; validação server-side. |
+| **Repudiation**           | Ações críticas realizadas sem rastreabilidade.                                   | Comunicação com a API com identificação do usuário; logs no backend. |
+| **Information Disclosure**| Exibição de dados sensíveis no navegador ou armazenamento local inseguro.        | Evitar armazenamento de dados sensíveis no localStorage; controlar visibilidade. |
+| **Denial of Service**     | Scripts que disparam múltiplas chamadas à API.                                   | Debounce/throttle no client; proteção na API. |
+| **Elevation of Privilege**| Interface exibe opções que o usuário não deveria ver.                            | Controle de acesso na renderização e principalmente na API. |
+
+---
+
+## 4. Conclusão
+
+A modelagem de ameaças permite antever riscos de segurança e aplicar estratégias preventivas desde as fases iniciais do desenvolvimento. A adoção do modelo STRIDE auxilia na categorização de vulnerabilidades e direcionamento de ações para mitigá-las. A segurança do sistema depende de práticas contínuas de revisão, monitoramento e atualização dos mecanismos de proteção.
+
