@@ -41,8 +41,8 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
   * Manual de uso do sistema:
 
 ## Contexto de Segurança
-  * Modelagem de Ameaças:
-  * [Guia de Boas Práticas de Desenvolvimento Seguro](./Guia-de-Boas-Práticas-de-Desenvolvimento-Seguro) (Incompleto)
+  * [Modelagem de Ameaças:](./Documento-de-Modelagem-de-Ameaças)
+  * [Guia de Boas Práticas de Desenvolvimento Seguro](./Guia-de-Boas-Práticas-de-Desenvolvimento-Seguro)
   * Modelagem de ameaças:
 
 ## Contexto de Infra
