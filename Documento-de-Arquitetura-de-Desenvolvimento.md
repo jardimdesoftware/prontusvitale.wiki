@@ -70,6 +70,10 @@ Esse padrão contribui para manter o código limpo, evitando repetição e conce
 
 # 4. Diagrama de Container
 
+O diagrama de container ilustra a arquitetura de software do sistema, mostrando como os contêineres se comunicam e distribuem responsabilidades. No diagrama abaixo podemos ver a comunicação entre os container do Prontuário Eletrônico para Policlínicas e Farmácias: 
+
+<img width="100%" alt="{5B18D3E7-F1EF-4A48-8FD5-341B830CC805}" src="https://github.com/user-attachments/assets/f4d37240-27ae-4481-865e-1f2236999a04" />
+
 # 5. Diagrama de Fluxo
 
 # 6. Conclusão
