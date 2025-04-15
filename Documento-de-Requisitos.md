@@ -1,5 +1,5 @@
 
-# Documento de Requisitos (histórias de usuários)  
+# Documento de Requisitos
 
 ---
 
