@@ -33,7 +33,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 - [Termo de Abertura do Projeto (TAP)](./Termo-de-Abertura-do-Projeto-(TAP))
 - [Análise de Concorrência](./Análise-de-Concorrência)
 - [Documento de Visão](./Documento-de-Visão)
-- [Documento de Requisitos (histórias de usuários)](./Documento-de-Requisitos-(histórias-de-usuários))
+- [Documento de Requisitos (histórias de usuários)](./Documento-de-Requisitos)
 - [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento) (Incompleto)
   * Documento de Modelagem de Dados:
   * Plano de Testes:
