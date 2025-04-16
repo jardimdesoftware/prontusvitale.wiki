@@ -74,9 +74,39 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
  * **Tipo:** Information Disclosure
  * **Descrição:** Dados pessoais ou clínicos podem ser armazenados em localStorage, cookies inseguros, ou exibidos no HTML.
  * **Mitigação:** Não armazenar dados sensíveis no client; mascarar dados na exibição.
-### 4.3.1  **OBS Falta terminar o do front, o do back e de dados**
+### 4.3.2 Manipulação do código do client
+ * **Tipo:** Tampering
+ * **Descrição:** Atacantes podem inspecionar, alterar scripts no navegador e modificar requisições.
+ * **Mitigação:** Ofuscação de código; validação total no backend.
+### 4.3.3 Falta de controle de interface
+ * **Tipo:** Elevation of Privilege
+ * **Descrição:** Botões ou rotas visíveis para todos, mesmo para usuários sem permissão.
+ * **Mitigação:** Controle de visibilidade no frontend por role; reforçar no backend.
+### 4.3.4 Execução de chamadas abusivas
+ * **Tipo:** Denial of Service
+ * **Descrição:** Um script pode fazer múltiplas chamadas à API a partir do browser.
+ * **Mitigação:** Debounce/throttle no client + rate limiting no backend.
 
-## 4.2 Ameaças Back End
+## 4.4 Ameaças Back End
+### 4.4.1 Requisições com tokens inválidos ou forjados
+ * **Tipo:** Spoofing
+ * **Descrição:** Ataques tentam usar JWT inválidos, vencidos ou com payload adulterado.
+ * **Mitigação:** Verificação da assinatura JWT e do tempo de expiração; autenticação robusta.
+### 4.4.2 Manipulação de payloads para burlar regras
+ * **Tipo:** Tampering
+ * **Descrição:** Alguém pode enviar dados modificados, tentando contornar regras (ex: alterar ID de paciente).
+ * **Mitigação:** DTOs, schemas de validação (pydantic, Joi, etc); validações lógicas no backend.
+### 4.4.3 Falta de rastreabilidade nas ações
+ * **Tipo:** Repudiation
+ * **Descrição:** Sem logs, o sistema não consegue provar quem fez o quê.
+ * **Mitigação:** Logging completo (userID, IP, ação, timestamp); uso de ferramentas como ELK.
+### 4.4.4 Exposição de dados via endpoints
+ * **Tipo:** Information Disclosure
+ * **Descrição:** Endpoints mal protegidos retornam dados sensíveis sem controle de acesso.
+ * **Mitigação:** Controle de escopo/role por endpoint; uso de serializadores que omitem dados sensíveis.
+### 4.4.5 **Falta o restande de back e de dados**
+### 4.4.6
+
 ## 4.2 Ameaças Banco de Dados
 
 ### 4.2.1
