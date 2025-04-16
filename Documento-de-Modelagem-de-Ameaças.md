@@ -104,12 +104,32 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
  * **Tipo:** Information Disclosure
  * **Descrição:** Endpoints mal protegidos retornam dados sensíveis sem controle de acesso.
  * **Mitigação:** Controle de escopo/role por endpoint; uso de serializadores que omitem dados sensíveis.
-### 4.4.5 **Falta o restande de back e de dados**
-### 4.4.6
+### 4.4.5 Ataques de sobrecarga (API abuse)
+ * **Tipo:** Denial of Service
+ * **Descrição:** Envio massivo de requisições pode derrubar a API.
+ * **Mitigação:** Rate limiting, uso de WAF, detecção de padrões de abuso.
+### 4.4.6 Usuários acessando rotas administrativas
+ * **Tipo:** Elevation of Privilege
+ * **Descrição:** Requisições diretas à API tentando acessar ações de admin.
+ * **Mitigação:** Middleware de autorização com base em roles; segregação de rotas sensíveis.
 
-## 4.2 Ameaças Banco de Dados
-
-### 4.2.1
+## 4.5 Ameaças Banco de Dados
+### 4.5.1 Injeção de SQL
+ * **Tipo:** Tampering
+ * **Descrição:** Inputs maliciosos tentam alterar consultas no banco.
+ * **Mitigação:** ORM seguro; uso de parâmetros em vez de string concat; validação rigorosa de inputs.
+### 4.5.2 Leitura de dados não autorizada
+ * **Tipo:** Information Disclosure
+ * **Descrição:** Consultas retornando mais dados que o necessário, ou acessos sem restrição.
+ * **Mitigação:** Políticas de acesso baseadas em escopo; limitar o que é retornado por consulta.
+### 4.5.3 Apagamento ou alteração maliciosa de dados
+ * **Tipo:** Tampering
+ * **Descrição:** Ataques internos ou falhas que modificam dados críticos sem registro.
+ * **Mitigação:** Controle de acesso forte; logs de alteração; backups regulares.
+### 4.5.4 Falta de rastreabilidade nas operações do banco
+ * **Tipo:** Repudiation
+ * **Descrição:** Sem auditoria, ações no banco não são rastreáveis.
+ * **Mitigação:** Habilitar logging/auditoria no banco (como PostgreSQL audit extension); controlar acesso administrativo.
 # 5. Conclusão
 
 A modelagem de ameaças permite antever riscos de segurança e aplicar estratégias preventivas desde as fases iniciais do desenvolvimento. A adoção do modelo STRIDE auxilia na categorização de vulnerabilidades e direcionamento de ações para mitigá-las. A segurança do sistema depende de práticas contínuas de revisão, monitoramento e atualização dos mecanismos de proteção.
