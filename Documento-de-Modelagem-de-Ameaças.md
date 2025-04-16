@@ -62,8 +62,20 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
 ---
 # 4. Diagrama de Ameaças
 ## 4.1 Diagrama
+![Captura de tela de 2025-04-15 21-38-39](https://github.com/user-attachments/assets/bd2cb4e2-5cc0-4de2-a578-81b76d8ac789)
+
 ## 4.2 Ameaças Usuário
-## 4.2 Ameaças Front End
+### 4.2.1 Uso indevido de credenciais (token roubado)
+ * **Tipo:** Spoofing
+ * **Descrição:** Se o usuário cair em phishing ou malware, o token JWT pode ser roubado e usado por um atacante.
+ * **Mitigação:** MFA (autenticação em dois fatores); expiração curta de tokens; uso de refresh tokens com controle de sessão.
+## 4.3 Ameaças Front End
+### 4.3.1 Exposição de dados sensíveis no navegador
+ * **Tipo:** Information Disclosure
+ * **Descrição:** Dados pessoais ou clínicos podem ser armazenados em localStorage, cookies inseguros, ou exibidos no HTML.
+ * **Mitigação:** Não armazenar dados sensíveis no client; mascarar dados na exibição.
+### 4.3.1  **OBS Falta terminar o do front, o do back e de dados**
+
 ## 4.2 Ameaças Back End
 ## 4.2 Ameaças Banco de Dados
 
