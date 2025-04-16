@@ -1,12 +1,12 @@
 # Modelagem de Ameaças
 
-## 1. Introdução
+# 1. Introdução
 
 Este documento descreve a modelagem de ameaças para o sistema, com foco na proteção de sua API e integração com o frontend. A abordagem utilizada é baseada no modelo STRIDE, que categoriza diferentes tipos de ameaças e propõe estratégias de mitigação. O objetivo é identificar pontos vulneráveis da aplicação e definir medidas preventivas que garantam a segurança e integridade dos dados e funcionalidades.
 
 ---
 
-## 2. Identificação dos Componentes do Sistema
+# 2. Identificação dos Componentes do Sistema
 
 O sistema é composto pelos seguintes componentes principais:
 
@@ -18,9 +18,9 @@ A comunicação entre frontend e API é realizada via HTTPS, com autenticação 
 
 ---
 
-## 3. Análise de Ameaças
+# 3. Análise de Ameaças
 
-### 3.1 Modelo STRIDE
+## 3.1 Modelo STRIDE
 
 O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida pela Microsoft. Ele categoriza ameaças de acordo com a tabela a seguir:
 
@@ -35,9 +35,9 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
 
 ---
 
-### 3.2 Ameaças e Mitigações
+## 3.2 Ameaças e Mitigações
 
-#### API
+### API
 
 | Ameaça                    | Possível Vetor                                                                  | Mitigação Proposta |
 |---------------------------|----------------------------------------------------------------------------------|---------------------|
@@ -48,7 +48,7 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
 | **Denial of Service**     | Envio massivo de requisições para sobrecarregar a API.                           | Rate limiting; throttling; monitoração ativa. |
 | **Elevation of Privilege**| Usuário comum tenta acessar rotas administrativas ou dados restritos.            | Autorização baseada em roles; checagem explícita por endpoint. |
 
-#### Frontend
+### Frontend
 
 | Ameaça                    | Possível Vetor                                                                  | Mitigação Proposta |
 |---------------------------|----------------------------------------------------------------------------------|---------------------|
@@ -60,8 +60,15 @@ O modelo STRIDE é uma metodologia de identificação de ameaças desenvolvida p
 | **Elevation of Privilege**| Interface exibe opções que o usuário não deveria ver.                            | Controle de acesso na renderização e principalmente na API. |
 
 ---
+# 4. Diagrama de Ameaças
+## 4.1 Diagrama
+## 4.2 Ameaças Usuário
+## 4.2 Ameaças Front End
+## 4.2 Ameaças Back End
+## 4.2 Ameaças Banco de Dados
 
-## 4. Conclusão
+### 4.2.1
+# 5. Conclusão
 
 A modelagem de ameaças permite antever riscos de segurança e aplicar estratégias preventivas desde as fases iniciais do desenvolvimento. A adoção do modelo STRIDE auxilia na categorização de vulnerabilidades e direcionamento de ações para mitigá-las. A segurança do sistema depende de práticas contínuas de revisão, monitoramento e atualização dos mecanismos de proteção.
 
