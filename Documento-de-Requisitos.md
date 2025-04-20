@@ -11,10 +11,10 @@ O avanço da tecnologia na área da saúde tem promovido a necessidade de soluç
 
 O Prontuário Eletrônico para Policlínicas e Farmácias é um sistema desenvolvido para otimizar a gestão de atendimentos e registros clínicos, garantindo segurança, eficiência e acessibilidade. Ele permite o cadastro de pacientes e profissionais, o agendamento de consultas, a geração de prescrições digitais e relatórios multiprofissionais, além de oferecer suporte a atendimentos remotos, como registros de informações em ambulâncias ou atendimentos domiciliares. O sistema será desenvolvido de forma a garantir a conformidade com a legislação vigente, como a Lei Geral de Proteção de Dados (LGPD), assegurando o sigilo e a integridade das informações.
 
-### 1.1 Objetivos  
+### 1.2 Objetivos  
 Este documento descreve os requisitos do sistema de Prontuário Eletrônico para Farmácias e Policlínicas. Seu propósito é fornecer clareza tanto para os desenvolvedores, durante a implementação, quanto para os usuários e gestores, ao compreenderem as funcionalidades e escopo do sistema.
 
-### 1.2 Escopo  
+### 1.3 Escopo  
 O sistema proposto visa digitalizar o processo de atendimento clínico, permitindo o cadastro de pacientes e profissionais, agendamento de consultas, emissão de prescrições, registro de atendimentos e geração de relatórios. O foco está em garantir acessibilidade, segurança e facilidade de uso, mesmo fora do ambiente hospitalar.
 
 ---
@@ -23,9 +23,11 @@ O sistema proposto visa digitalizar o processo de atendimento clínico, permitin
 
 ### 2.1 Perfis de Usuários  
 
-- **Administrador Local:** Responsável pela criação e gerenciamento de usuários, permissões e manutenção básica do sistema.  
-- **Médico/Farmacêutico:** Registra atendimentos, emite prescrições, acessa histórico do paciente.  
+- **Administrador/Gestão:** Responsável pela criação e gerenciamento de usuários, permissões e manutenção básica do sistema.  
+- **Médico:** Registra atendimentos, emite prescrições, acessa histórico do paciente.  
 - **Recepcionista:** Cadastra pacientes e agenda consultas.  
+- **Enfermeiro:**vpensar numa descricao
+- **Profissional de Saúde:** vpensar numa descricao 
 - **Paciente:** Acesso restrito às próprias informações.  
 
 ---
