@@ -46,8 +46,8 @@ O sistema proposto visa digitalizar o processo de atendimento clínico, permitin
 
 ### 2.3 Requisitos Não Funcionais  
 
-- **Desempenho:** O sistema deve responder em até 2 segundos para as principais operações.  
+- **Desempenho:** O sistema deve responder rapidamente as principais operações.  
 - **Segurança:** Deve garantir proteção de dados conforme a LGPD, com autenticação segura e trilhas de auditoria.  
-- **Usabilidade:** Interface amigável e de fácil navegação, com curva de aprendizado inferior a 1 hora.  
+- **Usabilidade:** Interface amigável e de fácil navegação, com baixa curva de aprendizado.  
 - **Escalabilidade:** Suporte à adição de novas funcionalidades e perfis sem reestruturação.  
 - **Compatibilidade:** Funciona em navegadores modernos (Chrome, Firefox, Safari).    
