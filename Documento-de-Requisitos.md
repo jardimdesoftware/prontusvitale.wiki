@@ -26,8 +26,8 @@ O sistema proposto visa digitalizar o processo de atendimento clínico, permitin
 - **Administrador/Gestão:** Responsável pela criação e gerenciamento de usuários, permissões e manutenção básica do sistema.  
 - **Médico:** Registra atendimentos, emite prescrições, acessa histórico do paciente.  
 - **Recepcionista:** Cadastra pacientes e agenda consultas.  
-- **Enfermeiro:**vpensar numa descricao
-- **Profissional de Saúde:** vpensar numa descricao 
+- **Enfermeiro:** Realiza triagem e alguns tratamentos.
+- **Profissional de Saúde:** Realiza os acompanhamentos e alguns tratamentos.
 - **Paciente:** Acesso restrito às próprias informações.  
 
 ---
@@ -39,7 +39,7 @@ O sistema proposto visa digitalizar o processo de atendimento clínico, permitin
 | RF01 | Cadastro de Pacientes | Como recepcionista, quero cadastrar pacientes com seus dados pessoais e histórico básico, para que seja possível iniciar atendimentos e manter um registro clínico confiável. | Essencial | O sistema aceita nome, CPF, endereço, telefone e histórico resumido. | Paciente cadastrado com sucesso e aparece na lista de busca. |  
 | RF02 | Triagem | Como enfermeiro, quero registrar sinais vitais e queixas iniciais do paciente, para preparar o atendimento médico. | Essencial | Permite salvar temperatura, pressão, frequência cardíaca, e observações. | Triagem é salva e vinculada ao prontuário do paciente. |  
 | RF03 | Registro Clínico | Como médico, quero registrar detalhes do atendimento clínico, incluindo anamnese, condutas e internações, para documentar o quadro do paciente. | Essencial | Campos para anamnese, diagnóstico, condutas e internação. | Médico registra todas as informações e salva no prontuário. |  
-| RF04 | Emissão de Prescrições | Como médico, quero gerar prescrições digitais com medicamento, posologia e forma de uso, para orientar o paciente de forma legal e segura. | Essencial | Permite escolher medicamentos convencionais ou especiais, com assinatura digital e QR Code. | Prescrição gerada, salva e disponível para impressão ou envio. |  
+| RF04 | Emissão de Prescrições | Como médico, quero gerar prescrições digitais com medicamento, posologia e forma de uso, para orientar o paciente de forma legal e segura. | Essencial | Permite escolher medicamentos convencionais ou especiais, com assinatura digital. | Prescrição gerada, salva e disponível para impressão ou envio. |  
 | RF05 | Emissão de Atestados | Como médico, quero emitir atestados personalizados conforme a necessidade do paciente, para justificar condições clínicas. | Essencial | Campo de texto livre com validade legal e assinatura digital. | Atestado emitido, salvo no prontuário e disponível para impressão. |  
 | RF06 | Prontuário Integrado (CROSS) | Como profissional, quero acessar a plataforma CROSS por link, para encaminhar pacientes de alta complexidade. | Desejável | Link funcional visível no sistema para acesso à plataforma externa. | Profissional clica no link e acessa a plataforma CROSS. |  
 | RF07 | Histórico de Exames | Como profissional, quero visualizar a aba com histórico de exames do paciente, para acompanhar sua evolução. | Essencial | Listagem por data com tipo de exame e resultado (se houver). | Profissional acessa e navega pelo histórico com facilidade. |  
