@@ -135,6 +135,44 @@ Descrição: Representa as notas adicionadas por múltiplos profissionais de sa�
 | **Text**         | Texto com o conteúdo da nota                   |
 | **Date**         | Data em que a nota foi registrada             |
 
+### 5.10 **Anamnesia**
+
+Descrição: Representa a anamnesia registrada do paciente.
+
+| Atributo                      | Tipo      | Descrição                                                                 |
+|-------------------------------|-----------|---------------------------------------------------------------------------|
+| ID                            | int       | Identificador único da anamnese (PK).                                      |
+| PressaoArterial               | decimal   | Pressão arterial do paciente.                                              |
+| Glicose                       | decimal   | Nível de glicose no sangue do paciente.                                   |
+| Temperatura                   | decimal   | Temperatura corporal do paciente.                                         |
+| FrequenciaRespiratoria        | decimal   | Frequência respiratória do paciente.                                      |
+| TipoSanguineo                 | string    | Tipo sanguíneo do paciente.                                               |
+| Peso                          | decimal   | Peso do paciente.                                                         |
+| FrequenciaCardiaca            | decimal   | Frequência cardíaca do paciente.                                           |
+| SaturacaoOximetrica           | decimal   | Saturação de oxigênio no sangue do paciente.                              |
+| Altura                        | decimal   | Altura do paciente.                                                       |
+| TipoAlergias                  | string    | Tipo de alergias do paciente.                                             |
+| TipoAntecedentesPatologicos   | string    | Tipo de antecedentes patológicos do paciente.                             |
+| TipoMedicacaoEmUso            | string    | Tipo de medicação em uso pelo paciente.                                   |
+| HipoteseMedica                | string    | Hipótese médica sobre a condição do paciente.                             |
+| CirurgiasAnteriores          | string    | Cirurgias anteriores do paciente.                                         |
+| ID_RegistroMedico             | int       | Identificador do registro médico associado à anamnese (FK).               |
+| StatusClassificacao           | string    | Status de classificação da anamnese (ex: completa, incompleta).            |
+| SinaisESintomas               | string    | Sinais e sintomas observados no paciente.                                 |
+
+### 5.11 **Certificados Médicos**
+
+Descrição: Representa os certificados médicos/atestados emitidos pelo profissional.
+
+| Atributo              | Tipo    | Descrição                                                           |
+|-----------------------|---------|---------------------------------------------------------------------|
+| ID                    | int     | Identificador único do atestado (PK).                               |
+| ID_RegistroMedico     | int     | Identificador do registro médico associado ao atestado (FK).       |
+| ID_Profissional       | int     | Identificador do profissional de saúde que emitiu o atestado (FK). |
+| Texto                 | text    | Texto do atestado médico.                                           |
+| DataEmissao           | date    | Data de emissão do atestado médico.                                 |
+
+
 # 6. Relacionamentos
 
 Os relacionamentos entre as entidades no sistema são fundamentais para garantir a integridade e a comunicação entre os dados. Abaixo estão descritos os principais relacionamentos entre as entidades.
@@ -188,6 +226,16 @@ Os relacionamentos entre as entidades no sistema são fundamentais para garantir
 
 - **Tipo de Relacionamento**: 1:N (Um usuário pode ter apenas um perfil, mas um perfil pode ser associado a vários usuários)
 - **Descrição**: Cada usuário é associado a um perfil, que define seu tipo (como médico, enfermeiro, recepcionista). Esse relacionamento é representado pela chave estrangeira **id_perfil** na entidade **Usuário**, que se refere ao **ID** da entidade **Perfil**.
+
+## 6.11 Relacionamento entre Registro Médico e Anamnese
+
+- **Tipo de Relacionamento**: 1:1 (Um registro médico tem uma anamnese)
+- **Descrição**: Cada registro médico pode estar associado a uma única anamnese. Esse relacionamento é representado pela chave estrangeira **id_registro_medico** na entidade **Anamnese**, que se refere ao **ID** da entidade **Registro Médico**.
+
+## 6.12 Relacionamento entre Registro Médico e Certificados Médicos (Atestados)
+
+- **Tipo de Relacionamento**: 1:N (Um registro médico pode gerar vários atestados)
+- **Descrição**: Cada registro médico pode gerar vários atestados médicos. Esse relacionamento é representado pela chave estrangeira **id_registro_medico** na entidade **Certificados Médicos**, que se refere ao **ID** da entidade **Registro Médico**.
 
 
 # 7 Conclusão
