@@ -1,12 +1,12 @@
-1. Introdução
+# 1 Introdução
 
 Este documento apresenta o Modelo Entidade-Relacionamento (ER) para o sistema de gestão da Policlínica, denominado Polifarm. O objetivo deste modelo é descrever as entidades, seus atributos e os relacionamentos entre elas, servindo como base para a implementação do banco de dados relacional que sustentará o sistema. A aplicação visa otimizar o gerenciamento de pacientes, agendamentos, serviços médicos e interações entre profissionais de saúde e pacientes, promovendo uma gestão mais eficiente e segura.
 
-2. Escopo
+# 2 Escopo
 
 O sistema Polifarm foi projetado para gerir as operações de uma policlínica, centralizando as informações de pacientes, serviços médicos, agendamentos, profissionais de saúde, e documentos associados. As funcionalidades incluem agendamento de consultas, registros médicos, emissão de receitas, encaminhamentos, e geração de relatórios. Além disso, o sistema permitirá o acompanhamento do histórico médico dos pacientes, promovendo a integração entre diversos profissionais e a transparência no atendimento.
 
-3. Minimundo
+# 3 Minimundo
 
 O sistema Polifarm objetiva informatizar e facilitar o gerenciamento de pacientes e serviços médicos em uma policlínica. Os principais usuários do sistema incluem pacientes, médicos, enfermeiros, coordenadores administrativos e equipe de recepção. Cada usuário terá um perfil específico de acesso, como médico, paciente, coordenador ou recepcionista, e o sistema permitirá a gestão dos seguintes processos:
 
@@ -20,11 +20,11 @@ Emissão de relatórios médicos e administrativos
 
 Encaminhamentos entre diferentes profissionais de saúde
 
-4. Diagrama Entidade-Relacionamento (ER)
+# 4 Diagrama Entidade-Relacionamento (ER)
 
 Este diagrama ilustra as entidades envolvidas no sistema e os relacionamentos entre elas, abordando os fluxos de dados entre pacientes, médicos, serviços, agendamentos e outros registros relevantes.
 
-5. Descrição das Entidades e Atributos
+# 5 Descrição das Entidades e Atributos
 
 5.1 Paciente
 
@@ -159,7 +159,7 @@ descricao: Texto com a descrição da orientação médica.
 
 data: Data em que a orientação foi fornecida.
 
-6. Relacionamentos
+#6. Relacionamentos
 
 6.1 Paciente - Serviço
 Cardinalidade: Um-para-Muitos.
