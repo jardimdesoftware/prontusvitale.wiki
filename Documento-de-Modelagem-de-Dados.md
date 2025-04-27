@@ -172,6 +172,15 @@ Descrição: Representa os certificados médicos/atestados emitidos pelo profiss
 | Texto                 | text    | Texto do atestado médico.                                           |
 | DataEmissao           | date    | Data de emissão do atestado médico.                                 |
 
+### 5.12 **Usuario**
+
+Descrição: Representa o usuario do sistema.
+
+| Atributo              | Tipo    | Descrição                                                           |
+|-----------------------|---------|---------------------------------------------------------------------|
+| ID                    | int     | Identificador único do usuario(PK).                               |
+| PerfilId       | int     | Identificador do perfil (FK). |
+| Nome                 | text    | Nome do usuario.                                           |
 
 # 6. Relacionamentos
 
