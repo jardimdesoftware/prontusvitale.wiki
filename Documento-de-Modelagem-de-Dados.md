@@ -23,8 +23,7 @@ Encaminhamentos entre diferentes profissionais de saúde
 # 4 Diagrama Entidade-Relacionamento (ER)
 
 Este diagrama ilustra as entidades envolvidas no sistema e os relacionamentos entre elas, abordando os fluxos de dados entre pacientes, médicos, serviços, agendamentos e outros registros relevantes.
-https://www.mermaidchart.com/raw/323e2e16-7e62-478b-bcf3-34556a26bce0?theme=dark&version=v0.1&format=svg
-
+![](https://www.mermaidchart.com/raw/323e2e16-7e62-478b-bcf3-34556a26bce0?theme=dark&version=v0.1&format=svg)
 ## 5. Descrição das Entidades e Atributos
 
 ### 5.1 Paciente
