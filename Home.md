@@ -4,7 +4,7 @@ Aqui você vai encontrar todos os documentos existentes de nosso projeto, para o
 
 Sprint Report: [Canva](https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaLBEiWcg/edit?utm_content=DAGhpgiz130&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-Confira o protótipo no Figma: [Protótipo Figma](https://www.figma.com/design/VhtGGbmfNwb0UPLYDx33U3/Prototipo-Prontuario-Eletronico-para-Farm%C3%A1cias-e-Policl%C3%ADnica?node-id=0-1&t=mCFk9i7cks7AybT4-1)
+Confira o protótipo: [Figma](https://www.figma.com/design/VhtGGbmfNwb0UPLYDx33U3/Prototipo-Prontuario-Eletronico-para-Farm%C3%A1cias-e-Policl%C3%ADnica?node-id=0-1&t=mCFk9i7cks7AybT4-1)
 
 # 🔎 Visão Geral do Projeto
 
