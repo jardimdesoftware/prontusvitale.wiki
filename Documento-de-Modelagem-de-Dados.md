@@ -41,7 +41,14 @@ Descrição: Representa os pacientes cadastrados no sistema, com informações p
 |**nascimento**| Data de nascimento do paciente|
 | **telefone** | Número de telefone de contato               |
 | **nomeMae**| Nome da mãe do paciente|
-| **endereco** | Endereço completo do paciente               |
+| **cep**| CEP do endereço do paciente  |
+| **cidade** | Cidade do endereço do paciente |
+| **bairro** | Bairro do endereço do paciente |
+| **rua** | Rua do endereço do paciente |
+| **numero** | Número do endereço do paciente |
+| **nomeEmergencia** | Nome do contato de emergência do paciente|
+| **parentescoEmergencia** | Parentesco do contato de emergência do paciente |
+| **telefoneEmergencia** | Telefone do contato de emergência do paciente |
 
 ### 5.2 Serviço
 
