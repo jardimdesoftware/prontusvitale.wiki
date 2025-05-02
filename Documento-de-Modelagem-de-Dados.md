@@ -34,9 +34,14 @@ Descrição: Representa os pacientes cadastrados no sistema, com informações p
 |------------|-----------------------------------------------|
 | **ID**     | Identificador único do paciente (PK)          |
 | **nome**   | Nome completo do paciente                     |
+| **nomeSocial**| Nome social do paciente|
 | **cpf**    | Cadastro de Pessoa Física                     |
-| **endereco** | Endereço completo do paciente                 |
-| **telefone** | Número de telefone de contato                |
+|**sus**| Número do SUS do paciente|
+|**rg**| RG do paciente|
+|**nascimento**| Data de nascimento do paciente|
+| **telefone** | Número de telefone de contato               |
+| **nomeMae**| Nome da mãe do paciente|
+| **endereco** | Endereço completo do paciente               |
 
 ### 5.2 Serviço
 
