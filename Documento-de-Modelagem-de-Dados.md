@@ -146,9 +146,9 @@ Descrição: Representa as notas adicionadas por múltiplos profissionais de sa�
 | **Text**         | Texto com o conteúdo da nota                   |
 | **Date**         | Data em que a nota foi registrada             |
 
-### 5.10 **Anamnesia**
+### 5.10 **Anamnese**
 
-Descrição: Representa a anamnesia registrada do paciente.
+Descrição: Representa a anamnese registrada do paciente.
 
 | Atributo                      | Tipo      | Descrição                                                                 |
 |-------------------------------|-----------|---------------------------------------------------------------------------|
