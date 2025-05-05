@@ -48,7 +48,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
   * Modelagem de ameaças:
 
 ## Contexto de Infra
-  * Guia de Execução e Configuração com docker e docker compose:
+  * [Guia de Execução e Configuração com docker e docker compose:](./Guia-de-Execução-e-Configuração-com-Docker-e-Docker-Compose)
   * Guia DevSecOps (CI/CD e Deploy):
 
 # 🎯 Marcos 
