@@ -1,6 +1,4 @@
-# 1. Introdução
-
-# 2. API
+# 1. API
 A API segue os princípios da Clean Architecture, proposta por Robert C. Martin (Uncle Bob). A estrutura foi desenhada para garantir baixo acoplamento, alta coesão e facilitar a manutenção e evolução do sistema.
 
 A arquitetura é dividida em camadas concêntricas, com dependências direcionadas de fora para dentro. Cada camada possui uma responsabilidade bem definida, conforme ilustrado abaixo:
@@ -21,7 +19,7 @@ Responsável por expor os endpoints da aplicação. Lida com a comunicação HTT
 🧭 Diagrama de Camadas
 ![image](https://github.com/user-attachments/assets/72bb6ee9-977d-4cd9-8256-e4368d4d9f01)
 
-# 3. Next Folders
+# 2. Next Folders
 
 O projeto utiliza o framework Next.js, estruturado com base no App Router. A seguir, são descritas as principais pastas do projeto front-end, com suas respectivas responsabilidades:
 
@@ -68,16 +66,18 @@ A pasta _utils/_ agrupa funções utilitárias e auxiliares utilizadas em divers
 
 Esse padrão contribui para manter o código limpo, evitando repetição e concentrando lógica de apoio em um único local.
 
-# 4. Diagrama de Container
+# 3. Diagrama de Container
 
 O diagrama de container ilustra a arquitetura de software do sistema, mostrando como os contêineres se comunicam e distribuem responsabilidades. No diagrama abaixo podemos ver a comunicação entre os container do Prontuário Eletrônico para Policlínicas e Farmácias: 
 
 <img width="100%" alt="{5B18D3E7-F1EF-4A48-8FD5-341B830CC805}" src="https://github.com/user-attachments/assets/f4d37240-27ae-4481-865e-1f2236999a04" />
 
-# 5. Diagrama de Fluxo
+# 4. Diagrama de Fluxo
+## 4.1 Fluxo Geral do Sistema
 ![CadastrarPaciente2](https://github.com/user-attachments/assets/d0230042-2e5b-48aa-a9c5-4e534171298b)
+## 4.2 Cadastro de Paciente
 ![CadastrarPaciente](https://github.com/user-attachments/assets/905f9bc6-88e6-4736-bd5e-ec78c1222e7f)
+## 4.3 Realizar Consulta
 ![RealizarConsulta2](https://github.com/user-attachments/assets/da4fb408-d387-4665-9ceb-c3670546e0a5)
-
-
-# 6. Conclusão
+## 4.4 Acompanhamento Multiprofissional
+![WhatsApp Image 2025-03-30 at 21 24 03](https://github.com/user-attachments/assets/e8ae97d8-cb75-49c9-ad97-46391181a9aa)
