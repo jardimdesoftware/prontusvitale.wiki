@@ -101,6 +101,7 @@ services:
     image: ghcr.io/ifpebj-ti/polifarm-backend:latest
     environment:
       - ASPNETCORE_ENVIRONMENT=Development
+      - CONNECTION_STRING=Host=database;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
     ports:
       - "8080:8080"
     networks:
@@ -116,9 +117,9 @@ services:
   database:
     image: postgres:latest
     environment:
+      - POSTGRES_DB=${POSTGRES_DB}
       - POSTGRES_USER=${POSTGRES_USER}
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
-      - POSTGRES_DB=${POSTGRES_DB}
     ports:
       - "5432:5432"
     volumes:
@@ -171,21 +172,27 @@ echo '<PAT>' | docker login ghcr.io -u <UserGithub> --password-stdin
 ```
 
 ### Passo 3:
-No diretório do projeto execute o seguinte comando para rodar o docker-compose:
-> ⚠️ **Importante:** Caso você esteja no Windows execute ``wsl`` no seu PowerShell antes do codigo a seguir.
+No diretório do projeto vamos executar as migrations e rodar o docker-compose:
+- Primeiro entre no diretório do backend com o comando ``cd backend``
+- Agora vamos executar as migrations com o comando ``dotnet tool run dotnet-ef migrations add "AdicionadoEntidadeUsuario" --project Infra``
+- Agora que as migrations foram executadas podemos voltar para o diretório raiz e rodar o docker-compose com os seguintes comandos:
 
 ```bash
-POSTGRES_USER=test \
-POSTGRES_PASSWORD=test \
-POSTGRES_DB=test \
+cd ..
+```
+> ⚠️ **Importante:** Caso você esteja no Windows execute ``wsl`` no seu PowerShell antes do codigo a seguir.
+```bash
+POSTGRES_USER=polifarm \
+POSTGRES_PASSWORD=polifarm \
+POSTGRES_DB=polifarm_db \
 docker compose up --build
 ```
 Para parar o projeto com docker:
 
 ```bash
-POSTGRES_USER=test \
-POSTGRES_PASSWORD=test \
-POSTGRES_DB=test \
+POSTGRES_USER=polifarm \
+POSTGRES_PASSWORD=polifarm \
+POSTGRES_DB=polifarm_db \
 docker compose down
 ```
 Após a conclusão, os serviços estarão disponíveis em:
