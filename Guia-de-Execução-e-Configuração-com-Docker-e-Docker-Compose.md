@@ -173,8 +173,8 @@ echo '<PAT>' | docker login ghcr.io -u <UserGithub> --password-stdin
 
 ### Passo 3:
 No diretório do projeto vamos executar as migrations e rodar o docker-compose:
-- Primeiro entre no diretório do backend com o comando ``cd backend``
-- Agora vamos executar as migrations com o comando ``dotnet tool run dotnet-ef migrations add "AdicionadoEntidadeUsuario" --project Infra``
+- Primeiro entre no diretório do backend com o comando ``cd backend/polifarm``
+- Agora vamos executar as migrations com o comando ``dotnet tool run dotnet-ef migrations add "AdicionadoEntidadeUsuario"``
 - Agora que as migrations foram executadas podemos voltar para o diretório raiz e rodar o docker-compose com os seguintes comandos:
 
 ```bash
