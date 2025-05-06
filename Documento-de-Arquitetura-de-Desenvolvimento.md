@@ -75,5 +75,9 @@ O diagrama de container ilustra a arquitetura de software do sistema, mostrando 
 <img width="100%" alt="{5B18D3E7-F1EF-4A48-8FD5-341B830CC805}" src="https://github.com/user-attachments/assets/f4d37240-27ae-4481-865e-1f2236999a04" />
 
 # 5. Diagrama de Fluxo
+![CadastrarPaciente2](https://github.com/user-attachments/assets/d0230042-2e5b-48aa-a9c5-4e534171298b)
+![CadastrarPaciente](https://github.com/user-attachments/assets/905f9bc6-88e6-4736-bd5e-ec78c1222e7f)
+![RealizarConsulta2](https://github.com/user-attachments/assets/da4fb408-d387-4665-9ceb-c3670546e0a5)
+
 
 # 6. Conclusão
