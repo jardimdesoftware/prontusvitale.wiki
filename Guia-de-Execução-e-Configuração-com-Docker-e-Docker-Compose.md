@@ -1,6 +1,6 @@
 # 🐳 Guia de Execução e Configuração com Docker e Docker Compose
 
-Este documento descreve o processo completo para configurar e executar o ambiente do projeto utilizando **Docker** e **Docker Compose**. Ele inclui a construção de containers para o frontend (Next.js)e o backend (.NET).
+Este documento descreve o processo completo para configurar e executar o ambiente do projeto utilizando **Docker** e **Docker Compose**. Ele inclui a construção de containers para o frontend (Next.js) e o backend (.NET).
 
 
 ## 📦 Pré-requisitos
