@@ -6,6 +6,19 @@ Este documento descreve a estratégia e o plano de testes para a **camada de Cas
 O objetivo é validar toda a **lógica de negócio**, **regras** e **fluxos de trabalho** do sistema de prontuário eletrônico de forma sistemática e automatizada, assegurando a **qualidade e robustez** da API.
 
 ---
+### 📌 Observação sobre Detalhamento dos Casos de Teste
+
+> Os **detalhamentos específicos de cada caso de teste** (como dados de entrada, mocks, condições de verificação e assertivas) **não serão descritos neste documento**.  
+> 
+> Em vez disso, seguirão o princípio de **documentação executável**, estando presentes diretamente no **código-fonte dos testes automatizados**, com nomes de métodos autoexplicativos e estrutura clara (padrão Arrange–Act–Assert).  
+> 
+> Essa abordagem garante:
+> 
+> - ✳️ **Precisão** – Os testes documentam exatamente o comportamento real implementado;
+> - 🔄 **Atualização contínua** – Sempre refletem o estado atual do sistema, evitando divergência entre código e documentação;
+> - 📐 **Legibilidade técnica** – Desenvolvedores e revisores podem compreender rapidamente os fluxos testados diretamente no repositório;
+> - 💡 **Apoio ao TDD/BDD** – Favorece uma cultura de testes como especificação viva do sistema.
+---
 
 ## 2. Objetivos dos Testes
 
@@ -120,11 +133,3 @@ A implementação será planejada em ciclos de desenvolvimento subsequentes.
 | `PAC-002`| ❌ CPF já cadastrado                      | `GetByCpf` retorna um `PatientEntity`        | `_useCase.Execute(dto)`   | Resultado: `BadRequest`. Mensagem: `"Paciente já cadastrado"`. `Save` não chamado. |
 | `PAC-003`| ❌ CPF em formato inválido                | Nenhum mock necessário                       | `_useCase.Execute(dto)`   | Resultado: `BadRequest`. Mensagem: `"CPF Inválido"`. `IGatewayPatient` não chamado. |
 | `PAC-004`| ❌ Erro interno ao salvar                 | `GetByCpf` retorna `null`, `Save` lança exceção | `_useCase.Execute(dto)` | Resultado: `InternalError`. Mensagem: `"Erro interno"`.                    |
-
----
-
-## 7. Próximos Passos
-
-- ✅ **Implementar Testes (Fase 1)**: Iniciar a implementação dos testes para os módulos prioritários.
-- 🔁 **Automatizar Execução**: Integrar a suíte de testes a um pipeline de CI/CD (GitHub Actions, Azure Pipelines).
-- 🧭 **Planejar Testes (Fase 2)**: Após a conclusão da Fase 1, planejar o desenvolvimento dos testes para os módulos de cobertura estendida.
