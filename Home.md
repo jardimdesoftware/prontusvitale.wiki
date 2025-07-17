@@ -37,7 +37,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 - [Documento de Visão](./Documento-de-Visão)
 - [Documento de Requisitos](./Documento-de-Requisitos)
 - [Documento de Arquitetura de Desenvolvimento](./Documento-de-Arquitetura-de-Desenvolvimento) (Incompleto)
-  * Documento de Modelagem de Dados:
+- [Documento de Modelagem de Dados](./Documento-de-Modelagem-de-Dados)
   * Plano de Testes:
   * Processo de Criação dos Testes Unitários:
   * Manual de uso do sistema:
