@@ -48,7 +48,7 @@ Seu principal objetivo é melhorar a experiência de pacientes e profissionais d
 
 ## Contexto de Infra
   * [Guia de Execução e Configuração com docker e docker compose](./Guia-de-Execução-e-Configuração-com-Docker-e-Docker-Compose)
-  * [Guia DevSecOps (CI/CD e Deploy)](./Guia DevSecOps)
+  * [Guia DevSecOps (CI/CD e Deploy)](./Guia-DevSecOps)
 
 # 🎯 Marcos 
 ✅❌
