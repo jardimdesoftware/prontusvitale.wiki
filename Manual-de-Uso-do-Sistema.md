@@ -19,8 +19,6 @@ O sistema possui diferentes perfis, cada um com permissões e visualizações es
 
 Para acessar o sistema, utilize o link fornecido e insira seu e-mail e senha nos campos indicados.
 
-![Tela de Login do Sistema]
-
 * **Email:** Digite seu endereço de e-mail cadastrado.
 * **Senha:** Digite sua senha de segurança.
 * **Esqueceu sua senha?:** Clique neste link para iniciar o processo de recuperação de senha.
@@ -29,8 +27,6 @@ Para acessar o sistema, utilize o link fornecido e insira seu e-mail e senha nos
 ### 2.2. Recuperação de Senha
 
 Caso você tenha esquecido sua senha ou precise redefini-la, clique em "Esqueceu sua senha?" na tela de login.
-
-![Tela de Recuperação de Senha]
 
 * **Email:** Digite o e-mail cadastrado em sua conta.
 * **Código de acesso:** Insira o código de acesso que será enviado para o seu e-mail.
@@ -41,8 +37,6 @@ Caso você tenha esquecido sua senha ou precise redefini-la, clique em "Esqueceu
 ### 2.3. Cadastro de Usuário (Admin)
 
 O cadastro de novos profissionais de saúde no sistema é realizado por um usuário com perfil de **Administrador**.
-
-![Tela de Cadastro de Usuário (Administrador)]
 
 * **Nome Completo:** Preencha o nome completo do novo usuário.
 * **Email:** Insira o endereço de e-mail do usuário.
@@ -59,9 +53,7 @@ Após o cadastro, o novo usuário poderá realizar o primeiro acesso conforme de
 
 Ao fazer login, você será direcionado para a **Página Inicial (Início)**. Esta página funciona como um painel de controle que exibe cards com atalhos para as principais funcionalidades e indicadores importantes, como o resumo de atendimentos da semana e a agenda. O conteúdo e os atalhos podem variar ligeiramente de acordo com seu perfil de usuário.
 
-![Página Inicial do Sistema (Dashboard)]
-
-* **Menu Lateral (☰):** Clique no ícone de três barras no canto superior esquerdo para expandir o menu lateral de navegação, que oferece acesso rápido às diferentes seções do sistema (Pacientes, Atendimento, Histórico, Acompanhamento, Relatório do Paciente).
+* **Menu Lateral (☰):** Clique no ícone de três barras no canto superior esquerdo para expandir o menu lateral de navegação, que oferece acesso rápido às diferentes seções do sistema (Meus Dados, Página Inicial e Sair).
 * **Sair:** Botão localizado no canto superior direito para deslogar do sistema.
 * **Resumo da Semana:** Exibe o número de atendimentos agendados para cada dia da semana.
 * **Agendamento:** Mostra os próximos agendamentos, com horário e nome do paciente.
@@ -76,16 +68,9 @@ Ao fazer login, você será direcionado para a **Página Inicial (Início)**. Es
 
 ### 3.2. Menu Lateral de Navegação
 
-Ao clicar no ícone de três barras (☰) na página inicial ou em outras telas, o menu lateral é exibido, permitindo navegar entre as principais seções do sistema.
-
-![Menu Lateral de Navegação Aberto](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b442_menu_lateral.png)
+Ao clicar no ícone de três barras (☰) na página inicial ou em outras telas, o menu lateral é exibido, permitindo navegar entre seções do sistema.
 
 * **Página inicial:** Retorna ao dashboard principal.
-* **Telas de acesso:** Lista as principais telas do sistema, como:
-    * **Atendimento:** Iniciar um novo atendimento.
-    * **Histórico:** Visualizar o histórico de atendimentos e procedimentos.
-    * **Acompanhamento:** Acompanhar o andamento de tratamentos.
-    * **Relatório do Paciente:** Gerar relatórios detalhados dos pacientes.
 * **João Antônio da Silva (Médico Cardiologista):** Exibe o nome e o perfil do usuário logado.
 * **Acesso Público:** Indica o perfil de acesso.
 * **Sair:** Desloga do sistema.
@@ -95,8 +80,6 @@ Ao clicar no ícone de três barras (☰) na página inicial ou em outras telas,
 ### 4.1. Gerenciamento de Pacientes
 
 A seção "Pacientes" permite gerenciar os dados dos pacientes cadastrados no sistema.
-
-![Listagem de Pacientes](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b3ff_pacientes.png)
 
 * **Pesquisar pacientes:** Campo para buscar pacientes pelo nome ou outros critérios.
 * **Listagem de Pacientes:** Tabela que exibe informações básicas dos pacientes, como Nome, CPF, SUS, Nome da Mãe e Endereço.
@@ -110,8 +93,6 @@ A seção "Pacientes" permite gerenciar os dados dos pacientes cadastrados no si
 ### 4.1.1. Cadastro de Novo Paciente
 
 Para cadastrar um novo paciente, clique no botão **"+ NOVO PACIENTE"** na tela de listagem de pacientes.
-
-![Tela de Cadastro de Novo Paciente](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b383_novo_paciente.png)
 
 * **Nome Completo:** Campo obrigatório para o nome completo do paciente.
 * **CPF:** Campo para o número do CPF.
@@ -128,15 +109,11 @@ Para cadastrar um novo paciente, clique no botão **"+ NOVO PACIENTE"** na tela 
 
 **Pop-up de Confirmação:** Após salvar, um pop-up de confirmação de "Paciente adicionado com sucesso!" será exibido.
 
-![Pop-up de Sucesso ao Adicionar Paciente](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b383_novo_paciente_popup.png)
-
 * **Fechar:** Clique para fechar o pop-up.
 
 ### 4.2. Agendamento
 
 A seção "Agendamento" permite aos profissionais de saúde agendar consultas ou procedimentos para os pacientes. Pode ser acessada pelo botão "Consultar Agenda" na Página Inicial ou por outras rotas no sistema.
-
-![Tela de Agendamento](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2a8f8_agendamento.png)
 
 * **Nome Completo:** Preencha o nome do paciente para o agendamento.
 * **Profissional:** Selecione o profissional que realizará o atendimento.
@@ -156,8 +133,6 @@ A seção "Agendamento" permite aos profissionais de saúde agendar consultas ou
 
 A seção "Acompanhamento" permite visualizar e gerenciar o status dos tratamentos dos pacientes.
 
-![Tela de Acompanhamento de Tratamentos](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2af87_acompanhamento.png)
-
 * **Status - Todos:** Filtro para exibir tratamentos por status (Todos, Em andamento, Finalizado, Suspenso, etc.).
 * **Pesquisar pacientes:** Campo para buscar tratamentos por paciente.
 * **Listagem de Acompanhamento:** Tabela que exibe informações como Paciente, Profissional, Início, Tratamento e Status.
@@ -167,8 +142,6 @@ A seção "Acompanhamento" permite visualizar e gerenciar o status dos tratament
 ### 4.3.1. Detalhes do Tratamento (Pop-up)
 
 Ao clicar em **"VER MAIS"** na tela de Acompanhamento, um pop-up com os detalhes do tratamento será exibido.
-
-![Pop-up de Detalhes do Tratamento](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2abe2_detalhes_tratamento.png)
 
 * **Dados do Paciente:** Exibe o nome, CPF, SUS e RG do paciente.
 * **Profissional Responsável:** Nome e especialidade do profissional.
@@ -180,15 +153,11 @@ Ao clicar em **"VER MAIS"** na tela de Acompanhamento, um pop-up com os detalhes
 
 **Pop-up de Confirmação de Acompanhamento Atualizado:** Após salvar as alterações nos detalhes do tratamento, um pop-up de sucesso será exibido.
 
-![Pop-up de Confirmação de Acompanhamento Atualizado](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2abe2_acompanhamento_confirmacao.png)
-
 * **Fechar:** Clique para fechar o pop-up.
 
 ## 5. Funcionalidades de Atendimento (Tela de Consulta)
 
 A "Tela de Consulta" é o ambiente principal para o profissional de saúde registrar as informações de um atendimento ao paciente. Pode ser acessada ao clicar em "Iniciar Atendimento" na tela de Pacientes.
-
-![Tela de Consulta](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b32d_tela_consulta.png)
 
 * **Dados do Paciente:** Exibe as informações básicas do paciente (Nome, CPF, SUS, RG), que são preenchidas automaticamente.
 * **Anamnese:** Seção para registrar informações como:
@@ -223,8 +192,6 @@ A "Tela de Consulta" é o ambiente principal para o profissional de saúde regis
 
 Ao clicar em **"Adicionar"** na seção "Prescrição de Medicação" na tela de consulta.
 
-![Pop-up de Adicionar Prescrição de Medicação](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b061_pop_up_prescricao_medicacao.png)
-
 * **Nome da Medicação:** Campo para o nome do medicamento.
 * **Dosagem:** Campo para a dosagem do medicamento.
 * **Observações:** Campo para observações adicionais sobre a prescrição.
@@ -235,8 +202,6 @@ Ao clicar em **"Adicionar"** na seção "Prescrição de Medicação" na tela de
 
 Ao clicar em **"Adicionar"** na seção "Prescrição de Exames" na tela de consulta.
 
-![Pop-up de Adicionar Prescrição de Exames](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b061_pop_up_prescricao_exames.png)
-
 * **Nome do Exame:** Campo para o nome do exame a ser solicitado.
 * **Observações:** Campo para observações adicionais sobre o exame.
 * **Voltar:** Cancela a adição do exame.
@@ -245,8 +210,6 @@ Ao clicar em **"Adicionar"** na seção "Prescrição de Exames" na tela de cons
 ### 5.3. Emissão de Atestado (Pop-up)
 
 Ao clicar em **"Emitir Atestado"** na tela de consulta.
-
-![Pop-up de Emissão de Atestado](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b061_pop_up_atestado.png)
 
 * **Data da Emissão:** Campo para a data de emissão do atestado.
 * **CID:** Campo para o Código Internacional de Doenças (CID).
@@ -257,11 +220,9 @@ Ao clicar em **"Emitir Atestado"** na tela de consulta.
 * **Gerar PDF:** Gera o atestado em formato PDF.
 * **Salvar:** Salva o atestado no sistema.
 
-## 6. Histórico do Paciente
+## 6. Tela de Prontuário
 
 A tela de "Histórico do Paciente" fornece uma visão consolidada de todos os dados registrados sobre um paciente específico ao longo do tempo, incluindo anamnese, exames, medicações e anotações. Pode ser acessada através do botão "Ver Prontuário" na tela de Pacientes.
-
-![Tela de Histórico do Paciente](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b3c5_historico_paciente.png)
 
 * **Dados do Paciente:** Informações básicas do paciente (Nome, CPF, SUS, Data de Nascimento).
 * **Data de Consulta:** Filtro para selecionar a data da consulta para visualização.
@@ -287,8 +248,6 @@ A tela de "Histórico do Paciente" fornece uma visão consolidada de todos os da
 
 A tela de "Registro de Procedimentos" permite documentar procedimentos realizados para um paciente.
 
-![Tela de Registro de Procedimentos](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b007_registro_procedimentos.png)
-
 * **Dados do Paciente:** Informações básicas do paciente (Nome, CPF, SUS, RG), preenchidas automaticamente.
 * **Tipo de Procedimento:** Campo para selecionar o tipo de procedimento.
 * **Profissional Responsável:** Campo para selecionar o profissional que realizou o procedimento.
@@ -301,15 +260,11 @@ A tela de "Registro de Procedimentos" permite documentar procedimentos realizado
 
 **Pop-up de Confirmação:** Após registrar, um pop-up de "Procedimento registrado com sucesso!" é exibido.
 
-![Pop-up de Sucesso ao Registrar Procedimento](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b007_registro_procedimentos_popup.png)
-
 * **Perfeito:** Clique para fechar o pop-up.
 
 ## 8. Histórico Geral de Exames
 
 Esta tela apresenta um histórico de todos os exames realizados pelos pacientes no sistema.
-
-![Tela de Histórico de Exames](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b007_historico_exames.png)
 
 * **Pesquisar Paciente/Data:** Campo para buscar exames por paciente ou data.
 * **Listagem de Exames:** Tabela com informações como Paciente, Profissional, Data, Especialidade, Exame e Status.
@@ -319,8 +274,6 @@ Esta tela apresenta um histórico de todos os exames realizados pelos pacientes 
 ### 8.1. Detalhes do Exame (Pop-up)
 
 Ao clicar em **"VER MAIS"** na tela de Histórico de Exames, um pop-up com os detalhes do exame será exibido.
-
-![Pop-up de Detalhes do Exame](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b007_historico_popup.png)
 
 * **Dados do Paciente:** Exibe o nome, CPF, SUS e RG do paciente.
 * **Profissional Solicitante:** Nome e especialidade do profissional que solicitou o exame.
@@ -333,8 +286,6 @@ Ao clicar em **"VER MAIS"** na tela de Histórico de Exames, um pop-up com os de
 
 A seção "Relatório do Paciente" permite gerar relatórios detalhados dos atendimentos e procedimentos de pacientes específicos.
 
-![Tela de Relatório do Paciente](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2a8f8_relatorio_paciente.png)
-
 * **Pesquisar pacientes:** Campo para buscar relatórios por nome do paciente.
 * **Listagem de Relatórios:** Tabela que exibe Paciente, Profissional, Data e Tipo de Atendimento.
 * **GERAR RELATÓRIO:** Botão para gerar o relatório completo do atendimento.
@@ -345,8 +296,6 @@ A seção "Relatório do Paciente" permite gerar relatórios detalhados dos aten
 
 Ao clicar em "GERAR RELATÓRIO", uma tela com o resumo clínico e o histórico detalhado do paciente será exibida.
 
-![Tela de Detalhes do Relatório do Paciente](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2a89e_relatorio_paciente_detalhes.png)
-
 * **Informações do Paciente:** Exibe nome, CPF e SUS.
 * **Resumo Clínico:** Um breve resumo dos últimos atendimentos, diagnósticos, medicações e procedimentos.
 * **Histórico:** Tabela detalhada com "Resumo Clínico", "Profissional", "Data" e "Tipo de Atendimento" para cada evento no histórico do paciente.
@@ -355,8 +304,6 @@ Ao clicar em "GERAR RELATÓRIO", uma tela com o resumo clínico e o histórico d
 ## 10. Estatísticas do Sistema
 
 A tela de "Estatísticas" oferece uma visão geral dos dados de uso do sistema, como atendimentos, procedimentos e usuários ativos. Pode ser acessada através do botão "Ver Estatísticas" na Página Inicial.
-
-![Tela de Estatísticas do Sistema](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2a89e_estatisticas.png)
 
 * **Estatística do Sistema:** Título da seção.
 * **Filtro de Data (Hoje - 01/04):** Permite filtrar as estatísticas por período.
@@ -376,11 +323,8 @@ A tela de "Estatísticas" oferece uma visão geral dos dados de uso do sistema, 
 
 Para usuários com perfil de **Administrador**, esta tela permite gerenciar os profissionais de saúde que têm acesso ao sistema.
 
-![Tela de Profissionais Cadastrados](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPOSITORIO/main/caminho/para/image_f2b768_profissionais_cadastrados.png)
-
 * **Pesquisar profissionais:** Campo para buscar profissionais por nome ou e-mail.
 * **Listagem de Profissionais:** Tabela que exibe Nome, Email, Perfil, Status e Ações.
 * **EDITAR:** Botão para editar as informações de um profissional.
-* **DESATIVAR/ATIVAR:** Botão para alterar o status do profissional (Ativo/Inativo).
 * **+ NOVO CADASTRO:** Botão para cadastrar um novo profissional (conforme descrito na seção 2.3).
 * **Paginação:** Botões numerados para navegar entre as páginas da listagem.
