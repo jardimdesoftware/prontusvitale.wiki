@@ -6,6 +6,8 @@ Sprint Report: [Canva](https://www.canva.com/design/DAGhpgiz130/egTuhDOkyuGhuHaL
 
 Confira o protótipo: [Figma](https://www.figma.com/design/VhtGGbmfNwb0UPLYDx33U3/Prototipo-Prontuario-Eletronico-para-Farm%C3%A1cias-e-Policl%C3%ADnica?node-id=0-1&t=iwAvSqUn8o1SuAqT-1)
 
+Confira nossa apresentação: [Vídeo da Apresentação](https://drive.google.com/file/d/1PbbS-RKdrfVAxj5--CN__IfIwBzOAMzw/view)
+
 # 🔎 Visão Geral do Projeto
 
 O Prontuário Eletrônico para Policlínicas e Farmácias é uma solução digital projetada para otimizar a gestão de atendimentos e registros clínicos de forma segura e eficiente. O sistema facilita o cadastro de pacientes e profissionais, agendamento de consultas, e geração de prescrições digitais e relatórios multiprofissionais. Com acesso via web, oferece suporte a atendimentos remotos, permitindo o registro de informações no prontuário, independentemente da situação, como em ambulâncias ou atendimentos domiciliares.
