@@ -88,12 +88,14 @@ O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil 
 
 ---
 
-#### 🧩 Cenário 1 – Login bem sucedido
+#### Cenário 1 – Login bem sucedido
 
 ```gherkin
-Given <contexto inicial>
-When <ação realizada pelo usuário>
-Then <resultado esperado>
+Given <que o usuário está na página de login>
+And <possui um EMAIL e senha válidos cadastrados no sistema>
+When <ele insere suas credenciais corretamente e clica em "Entrar">
+Then <o sistema autentica o usuário>
+And <redireciona para o painel inicial correspondente ao seu perfil>
 ```
 
 
