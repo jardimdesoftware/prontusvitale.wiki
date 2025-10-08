@@ -14,7 +14,7 @@
 5. [Perfis de Usuário](#5-perfis-de-usuário)
 6. [Estrutura do Documento](#6-estrutura-do-documento)
 7. [Funcionalidades e Cenários](#7-funcionalidades-e-cenários)
-    - [7.1 Cadastro de Pacientes](#71-cadastro-de-pacientes)
+    - [7.1 Login no Sistema](#71-login-no-sistema)
     - [7.2 Triagem](#72-triagem)
     - [7.3 Registro Clínico](#73-registro-clínico)
 
@@ -80,7 +80,24 @@ Then <resultado esperado>
 
 ## 7. Funcionalidades e Cenários
 
-### 7.1 Cadastro de Pacientes
+### 7.1 Login no Sistema
+
+**Descrição da Funcionalidade**  
+O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil.  
+O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
+
+---
+
+#### 🧩 Cenário 1 – Login bem sucedido
+
+```gherkin
+Given <contexto inicial>
+When <ação realizada pelo usuário>
+Then <resultado esperado>
+```
+
+
+
 ### 7.2 Triagem
 ### 7.3 Registro Clínico
 
