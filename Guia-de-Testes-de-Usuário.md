@@ -85,7 +85,7 @@ Then <resultado esperado>
 **Descrição da Funcionalidade**  
 O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil. O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
 
----
+--
 
 #### Cenário 1 – Login bem sucedido
 
