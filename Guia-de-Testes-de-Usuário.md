@@ -133,12 +133,12 @@ O cadastro de pacientes permite o registro e a atualização dos dados pessoais,
 #### Cenário 1 – Cadastro bem-sucedido de paciente
 
 ```gherkin
-Given <que o usuário está na página de login>
-And <possui um EMAIL e senha válidos cadastrados no sistema>
-When <ele insere suas credenciais corretamente e clica em "Entrar">
-Then <o sistema autentica o usuário>
-And <redireciona para o painel inicial correspondente ao seu perfil>
-And <exibe mensagem "Login efetuado com sucesso">
+Given <que o usuário com permissão acessa o módulo “Cadastro de Pacientes”>
+And <preencheu corretamente todos os campos obrigatórios (nome completo e CPF)>
+When <ele clica no botão “Salvar”>
+Then <o sistema valida as informações inseridas>
+And <grava o novo paciente no banco de dados>
+And <exibe a mensagem “Paciente cadastrado com sucesso.">
 ```
 
 ---
