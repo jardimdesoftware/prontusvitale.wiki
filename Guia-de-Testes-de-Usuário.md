@@ -85,7 +85,6 @@ Then <resultado esperado>
 **Descrição da Funcionalidade**  
 O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil. O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
 
---
 
 #### Cenário 1 – Login bem sucedido
 
@@ -124,12 +123,12 @@ And <redireciona o usuário para a tela de login>
 | RNF02 | Segurança (LGPD, autenticação)  | Todos           | Essencial  |
 
 
+---
 ### 7.2 Cadastro de Pacientes
 
 **Descrição da Funcionalidade**  
 O cadastro de pacientes permite o registro e a atualização dos dados pessoais, de contato e clínicos dos pacientes atendidos na policlínica ou farmácia. Essas informações são essenciais para o histórico médico e controle de atendimentos. Somente usuários autorizados (como recepcionistas e administradores) podem realizar o cadastro e edição de dados.
 
----
 
 #### Cenário 1 – Cadastro bem-sucedido de paciente
 
@@ -141,6 +140,8 @@ Then <o sistema autentica o usuário>
 And <redireciona para o painel inicial correspondente ao seu perfil>
 And <exibe mensagem "Login efetuado com sucesso">
 ```
+
+---
 
 ### 7.3 Registro Clínico
 
