@@ -15,7 +15,7 @@
 6. [Estrutura do Documento](#6-estrutura-do-documento)
 7. [Funcionalidades e Cenários](#7-funcionalidades-e-cenários)
     - [7.1 Login no Sistema](#71-login-no-sistema)
-    - [7.2 Triagem](#72-triagem)
+    - [7.2 Cadastro de Pacientes](#72-cadastro-de-pacientes)
     - [7.3 Registro Clínico](#73-registro-clínico)
 
 8. [Referências](#8-referências)
@@ -83,8 +83,7 @@ Then <resultado esperado>
 ### 7.1 Login no Sistema
 
 **Descrição da Funcionalidade**  
-O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil.  
-O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
+O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil. O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
 
 ---
 
@@ -96,11 +95,53 @@ And <possui um EMAIL e senha válidos cadastrados no sistema>
 When <ele insere suas credenciais corretamente e clica em "Entrar">
 Then <o sistema autentica o usuário>
 And <redireciona para o painel inicial correspondente ao seu perfil>
+And <exibe mensagem "Login efetuado com sucesso">
 ```
 
+#### Cenário 2 – Login com credenciais inválidas
+
+```gherkin
+Given <que o usuário está na página de login>
+When <ele insere EMAIL ou senha incorretos>
+Then <o sistema exibe uma mensagem de erro “Email ou senha inválidos. Por favor, tente novamente.”>
+And <permanece na tela de login sem conceder acesso>
+```
+
+#### Cenário 3 – Logout do sistema
+
+```gherkin
+Given <que o usuário está autenticado>
+When <ele clica em “Sair” no menu do sistema(ou ícone correspondente)>
+Then <o sistema encerra a sessão atual>
+And <redireciona o usuário para a tela de login>
+```
+
+**Relação com Requisitos**
+
+| ID    | Requisito Relacionado             | Perfil Envolvido | Prioridade |
+|-------|----------------------------------|-----------------|------------|
+| RF09  | Cadastro de Usuários             | Todos           | Essencial  |
+| RNF02 | Segurança (LGPD, autenticação)  | Todos           | Essencial  |
 
 
-### 7.2 Triagem
+### 7.2 Cadastro de Pacientes
+
+**Descrição da Funcionalidade**  
+O cadastro de pacientes permite o registro e a atualização dos dados pessoais, de contato e clínicos dos pacientes atendidos na policlínica ou farmácia. Essas informações são essenciais para o histórico médico e controle de atendimentos. Somente usuários autorizados (como recepcionistas e administradores) podem realizar o cadastro e edição de dados.
+
+---
+
+#### Cenário 1 – Cadastro bem-sucedido de paciente
+
+```gherkin
+Given <que o usuário está na página de login>
+And <possui um EMAIL e senha válidos cadastrados no sistema>
+When <ele insere suas credenciais corretamente e clica em "Entrar">
+Then <o sistema autentica o usuário>
+And <redireciona para o painel inicial correspondente ao seu perfil>
+And <exibe mensagem "Login efetuado com sucesso">
+```
+
 ### 7.3 Registro Clínico
 
 ## 8. Referências
