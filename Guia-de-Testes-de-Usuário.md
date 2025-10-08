@@ -86,7 +86,7 @@ Then <resultado esperado>
 O login é o ponto de entrada do sistema. Ele garante que apenas usuários autorizados — como administradores, recepcionistas, médicos, enfermeiros e demais profissionais de saúde — tenham acesso às funcionalidades correspondentes ao seu perfil. O processo deve validar credenciais (EMAIL e senha), verificar o tipo de perfil e redirecionar o usuário à interface adequada.
 
 
-#### Cenário 1 – Login bem sucedido
+#### Cenário 1 – Login bem sucedido ✅
 
 ```gherkin
 Given <que o usuário está na página de login>
@@ -97,7 +97,7 @@ And <redireciona para o painel inicial correspondente ao seu perfil>
 And <exibe mensagem "Login efetuado com sucesso">
 ```
 
-#### Cenário 2 – Login com credenciais inválidas
+#### Cenário 2 – Login com credenciais inválidas ✅
 
 ```gherkin
 Given <que o usuário está na página de login>
@@ -106,7 +106,7 @@ Then <o sistema exibe uma mensagem de erro “Email ou senha inválidos. Por fav
 And <permanece na tela de login sem conceder acesso>
 ```
 
-#### Cenário 3 – Logout do sistema
+#### Cenário 3 – Logout do sistema ✅
 
 ```gherkin
 Given <que o usuário está autenticado>
@@ -129,8 +129,18 @@ And <redireciona o usuário para a tela de login>
 **Descrição da Funcionalidade**  
 O cadastro de pacientes permite o registro e a atualização dos dados pessoais, de contato e clínicos dos pacientes atendidos na policlínica ou farmácia. Essas informações são essenciais para o histórico médico e controle de atendimentos. Somente usuários autorizados (como recepcionistas e administradores) podem realizar o cadastro e edição de dados.
 
+#### Cenário 1 – Acessar tela de cadastro de paciente ✅
 
-#### Cenário 1 – Cadastro bem-sucedido de paciente
+```gherkin
+Given <>
+And <>
+When <>
+Then <>
+And <>
+And <>
+```
+
+#### Cenário 1 – Cadastro bem-sucedido de paciente ❌
 
 ```gherkin
 Given <que o usuário com permissão acessa o módulo “Cadastro de Pacientes”>
@@ -140,6 +150,30 @@ Then <o sistema valida as informações inseridas>
 And <grava o novo paciente no banco de dados>
 And <exibe a mensagem “Paciente cadastrado com sucesso.">
 ```
+
+#### Cenário 2 –  ❌
+
+```gherkin
+Given <>
+And <>
+When <>
+Then <>
+And <>
+And <>
+```
+
+
+#### Cenário 3 –  ❌
+
+```gherkin
+Given <>
+And <>
+When <>
+Then <>
+And <>
+And <>
+```
+
 
 ---
 
