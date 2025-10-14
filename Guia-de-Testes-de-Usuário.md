@@ -132,12 +132,10 @@ O cadastro de pacientes permite o registro e a atualização dos dados pessoais,
 #### Cenário 1 – Acessar tela de cadastro de paciente ✅
 
 ```gherkin
-Given <>
-And <>
-When <>
-Then <>
-And <>
-And <>
+Given <o usuário está na tela inicial do sistema>
+When <ele clica no botão de tela de pacientes>
+Then <é conduzido para a tela de pacientes>
+And <a tela carrega uma lista de pacientes>
 ```
 
 #### Cenário 1 – Cadastro bem-sucedido de paciente ❌
@@ -162,17 +160,6 @@ And <>
 And <>
 ```
 
-
-#### Cenário 3 –  ❌
-
-```gherkin
-Given <>
-And <>
-When <>
-Then <>
-And <>
-And <>
-```
 
 
 ---
