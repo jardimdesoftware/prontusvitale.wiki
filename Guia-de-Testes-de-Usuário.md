@@ -115,6 +115,17 @@ Then <o sistema encerra a sessão atual>
 And <redireciona o usuário para a tela de login>
 ```
 
+#### Cenário 4 – Solicitação de redefinição de senha ❌
+
+```gherkin
+Given <o usuário está na tela de login>
+AND <o usuário esqueceu sua senha>
+AND <cessa o link “Esqueci minha senha”>
+When <insere o e-mail cadastrado e solicita o código>
+Then <o sistema envia um código de verificação para o e-mail informado>
+```
+
+
 **Relação com Requisitos**
 
 | ID    | Requisito Relacionado             | Perfil Envolvido | Prioridade |
