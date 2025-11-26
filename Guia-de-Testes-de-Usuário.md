@@ -6,22 +6,6 @@
 
 ---
 
-## Índice
-1. [Introdução](#1-introdução)
-2. [Objetivo](#2-objetivo)
-3. [Escopo](#3-escopo)
-4. [Estratégia de Testes](#4-estratégia-de-testes)
-5. [Perfis de Usuário](#5-perfis-de-usuário)
-6. [Estrutura do Documento](#6-estrutura-do-documento)
-7. [Funcionalidades e Cenários](#7-funcionalidades-e-cenários)
-    - [7.1 Login no Sistema](#71-login-no-sistema)
-    - [7.2 Cadastro de Pacientes](#72-cadastro-de-pacientes)
-    - [7.3 Registro Clínico](#73-registro-clínico)
-
-8. [Referências](#8-referências)
-
----
-
 ## 1. Introdução
 
 O objetivo deste guia é fornecer uma visão estruturada de testes que refletem **a experiência real do usuário**.  
@@ -177,4 +161,39 @@ And <>
 
 ### 7.3 Registro Clínico
 
-## 8. Referências
+## Considerações Finais 
+
+Este guia de testes cobre os principais fluxos do sistema para policlínicas e farmácias. Recomenda-se:
+
+- Executar os testes na ordem apresentada para garantir que funcionalidades básicas estejam operacionais antes de testar funcionalidades avançadas.
+- Documentar todos os bugs encontrados, com capturas de tela e passos para reprodução.
+- Realizar testes em diferentes navegadores (Chrome, Firefox, Edge, Safari).
+- Testar em dispositivos móveis para verificar a responsividade.
+- Validar as regras de negócio específicas do curso e da instituição.
+- Testar integrações com sistemas externos (e-mail, repositório institucional, etc.).
+
+---
+
+## Perfis de Teste Sugeridos
+
+- **Enfermeiro**: Profissional que    
+
+---
+
+## Critérios de Aceitação Gerais
+
+- Todos os formulários devem validar campos obrigatórios.
+- Mensagens de erro devem ser claras e orientativas.
+- Todas as ações importantes devem gerar notificações.
+- O sistema deve ser responsivo em diferentes dispositivos.
+- Documentos em PDF devem ser gerados corretamente.
+- E-mails devem ser enviados com as informações corretas.
+- Prazos devem ser respeitados e alertas enviados adequadamente.
+
+---
+
+### Versão do Documento
+- **Versão:** 1.0  
+- **Data de Criação:** 15/11/2025  
+- **Responsável:** Equipe de TI - IFPE Campus Belo Jardim  
+- **Baseado em:** Manual do Usuário e User Stories do sistema 
