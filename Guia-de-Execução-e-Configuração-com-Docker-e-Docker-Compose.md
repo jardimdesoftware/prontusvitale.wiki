@@ -540,6 +540,10 @@ Ao rodar o backend e o banco pela primeira vez, as seeds e as migrations vão ex
 E-mail: joao.silva@polifarm.com
 Senha: Oi@12345
 
+Usuário Admin:
+E-mail: teste@gmail.com
+Senha: teste@gmail.com_123.456.789-10
+
 ## 🔔 Links dashboards do grafana
 [Métricas da Aplicação](https://grafana.com/orgs/dotnetteam)
 [Métricas da Máquina](https://grafana.com/grafana/dashboards/1860-node-exporter-full/)
